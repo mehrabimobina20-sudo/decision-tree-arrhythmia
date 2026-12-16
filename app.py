@@ -6,11 +6,11 @@ import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).parent
-bundle = joblib.load(ROOT / "models" / "decision_tree.joblib")
+bundle = joblib.load (ROOT / "decision_tree.joblib")
 model = bundle["model"]
 features = bundle["features"]
 medians = bundle["medians"]
-metrics = json.loads((ROOT / "models" / "metrics.json").read_text(encoding="utf-8"))
+metrics = json.loads((ROOT / "metrics.json").read_text(encoding="utf-8"))
 
 st.set_page_config(page_title="پیش‌بینی آریتمی قلبی", page_icon="❤️", layout="wide")
 st.markdown("""
